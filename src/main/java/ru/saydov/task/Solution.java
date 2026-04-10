@@ -155,15 +155,6 @@ public final class Solution {
             return x;
         }
 
-        /**
-         * Объединяет множества, содержащие элементы {@code a} и {@code b}.
-         *
-         * <p>Меньшее по рангу дерево подвешивается к большему,
-         * что гарантирует логарифмическую высоту.
-         *
-         * @param a индекс первого элемента
-         * @param b индекс второго элемента
-         */
         void union(int a, int b) {
             var rootA = find(a);
             var rootB = find(b);
